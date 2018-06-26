@@ -19,3 +19,6 @@ far enough to be able to find new paths to the best set of parameters.
 Benchmark mode is of little use for the average user.
 It's more for people who like genetic algorithm development and are willing
 to test new settings and push commits to the GA system of japonicus.
+
+Currently, the implemented GA system is not perfect but seems good enough for the job
+on trading bots.

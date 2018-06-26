@@ -16,7 +16,7 @@ T.2 -> $cd [japonicus dir]
     -b for bayesian optimization;
     
     [optional GA methods]
-    -c to use an alternative ~experimental genetic algorithm;
+    -c to use an alternative ~experimental genetic algorithm internal representation;
 
     [strategy selector] 
     -r run with random strategy
