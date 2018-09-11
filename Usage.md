@@ -9,11 +9,10 @@ $node gekko.js --ui
 $node web/server.js
 
 T.2 -> $cd [japonicus dir]
-       $python japonicus.py [-g|-b] [-c] [-k] [--repeat <X>] [ [-r|--strat <Strategy>|--skeleton <Skeleton>] [-w]
+       $python japonicus-run [-g|-b] [-c] [-k] [--repeat <X>] [ [-r|--strat <Strategy>|--skeleton <Skeleton>] [-w]
 
     [main optimization options]
     -g for genetic algorithm;
-    -b for bayesian optimization;
     
     [optional GA methods]
     -c to use an alternative ~experimental genetic algorithm internal representation;

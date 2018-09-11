@@ -1,7 +1,12 @@
 #### Docker Compose
 
-You can include japonicus to gekko image by adding the following snippet to gekkos docker-compose file
+An easy method to deploy japonicus to a remote server like AWS is to use docker.
+First you build your gekko docker image, then just run this from japonicus source directory:
 
+
+`$sudo env JARGS="-gc --strat=NEO" docker-compose up`
+
+Alternatively, add this to gekko docker-compose file.
 ```yml
   japonicus:
     build: relative-path-from-gekko-to-the-japonicus-repo/
@@ -13,11 +18,6 @@ You can include japonicus to gekko image by adding the following snippet to gekk
       - 5000:5000
 ```
 
-and by setting the `GekkoURLs` config to the container gekko name
-```python
-# Settings.py
-'GekkoURLs': ['http://gekko:3000']
-```
 
-japonicus will choose a random item of the list to fetch candles and scansets.
+
 
